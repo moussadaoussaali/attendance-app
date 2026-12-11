@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.local
+.env.production
+frontend/dist/
+.vercel/
+*.log
+.DS_Store
